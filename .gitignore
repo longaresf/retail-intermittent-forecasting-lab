@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+outputs/
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.zip
+!data/raw/.gitkeep
+.DS_Store
