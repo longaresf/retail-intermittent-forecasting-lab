@@ -1,5 +1,7 @@
 # Retail Intermittent Forecasting Lab
 
+![Retail Intermittent Forecasting Lab Banner](docs/banner.png)
+
 ## Business Impact and Problem Solved
 
 Retailers and supply-chain teams frequently struggle to forecast slow-moving,

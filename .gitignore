@@ -9,3 +9,4 @@ data/raw/*.xlsx
 data/raw/*.zip
 !data/raw/.gitkeep
 .DS_Store
+*.Identifier
