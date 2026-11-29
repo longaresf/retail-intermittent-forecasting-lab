@@ -1,0 +1,12 @@
+services:
+  forecast-pipeline:
+    build: .
+    command: python main.py
+    volumes:
+      - ./data:/app/data
+      - ./outputs:/app/outputs
+
+  test:
+    build: .
+    profiles: ["test"]
+    command: pytest -q
